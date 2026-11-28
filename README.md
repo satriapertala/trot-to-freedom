@@ -2,9 +2,9 @@
 
 A turkey escape game for the make.fun bounty [turkey-run-game-01](https://make.fun/bounty/turkey-run-game-01): run the turkey from the farmyard through the barn to Grandma's kitchen door and escape becoming Thanksgiving dinner.
 
-[![turkey-run-game-01 live](https://img.shields.io/badge/live-turkey--run--game--01-orange)](https://make.fun/bounty/turkey-run-game-01)
-[![competition feed](https://img.shields.io/badge/feed-entries-blue)](https://make.fun/bounty/turkey-run-game-01)
-[![pot $250](https://img.shields.io/badge/pot-%24250-green)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/satriapertala/trot-to-freedom/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/satriapertala/trot-to-freedom/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 ## Play
 
